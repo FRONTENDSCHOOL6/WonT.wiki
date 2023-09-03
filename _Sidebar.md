@@ -2,7 +2,8 @@
 
 ## [프로젝트 소개 🚗](https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/%F0%9F%A6%BE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
 
-- 기술 스택 ⚡
+- [기술 스택 ⚡](https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%E2%9A%A1)
+
 
 ## 주간 스프린트
 
