@@ -1,17 +1,12 @@
 
 ![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/936351ce-6448-4402-abb5-66ded690d845)
 
-## 10조 프로젝트는 어떤 서비스 입니까 ?
-* 완전
-* 멋진
-* 최고
-* 서비스입니다
-> 내용은 (배포주소 - 하이퍼링크) 들어가시거나 , (리드미 - 하이퍼링크) 를 확인해주세요
+
 
 
 ## 10조 팀원들을 소개합니다 !
-| 고명현 (깃 아이디 하이퍼링크) | 사진 (100x100)  | 하고 싶은 말  |
+| 고명현 <br> [Myeonghyun Ko](https://github.com/gobeeisfree) | ![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/07a9726d-e037-4f59-aac9-a495dd35a158)  | 저는 고명현 입니다 !  |
 |:-:|:-:|:-:|
-| 장현주 (깃 아이디 하이퍼링크) | 사진 (100x100)  | 하고 싶은 말  |
-| 정소이 (깃 아이디 하이퍼링크) | 사진 (100x100)  | 하고 싶은 말  |
-| 전선용 (깃 아이디 하이퍼링크) | 사진 (100x100)  | 하고 싶은 말  |
+| 장현주 <br> [Jang HyeonJu](https://github.com/hyeonjuuu) | ![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/562e595f-b12f-49f2-bfb3-87ba2201ab4b) | 저는 장현주 입니다 !  |
+| 정소이 <br> [uniS2](https://github.com/uniS2) | ![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/33d929a1-9386-4935-8dd6-4bef0bb185fb)  | 저는 정소이 입니다 !  |
+| 전선용 <br> [sy0725](https://github.com/sy0725) | ![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/c97eeb1a-7293-4c13-97d0-dccd22a88dd5)  | 저는 전선용 입니다 !  |
