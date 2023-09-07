@@ -61,6 +61,17 @@ return 'hello'
 };
 ```
 
+✳️export / import✳️
+* 컴포넌트 내보내기는 `export` 키워드를 함수 앞에 작성 <br>
+  ex) `export default function Greeting` <br>
+
+✳️etc✳️
+* 늘여 쓰기를 권장합니다. <br>
+  ex) `btn` 보다는 `button` , `e` 보다는 `event` <br>
+* 변수는 `const` 로 통일합니다. 하지만 필요한 경우 `let` 을 사용합니다. (var 금지) <br>
+  ex) `const a = 1 ` <br>
+* 설명이 필요한 기능들에 대해서는 주석을 작성 합니다.
+
 
 
 
