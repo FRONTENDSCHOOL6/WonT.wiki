@@ -1,4 +1,6 @@
-# ✴️멋쟁이 10조✴️
+
+![image](https://github.com/FRONTENDSCHOOL6/react-project-10/assets/125878245/936351ce-6448-4402-abb5-66ded690d845)
+
 ## 10조 프로젝트는 어떤 서비스 입니까 ?
 * 완전
 * 멋진
