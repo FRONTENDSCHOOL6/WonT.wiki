@@ -1,5 +1,5 @@
-<details>
-<summary><h2>Commit Convention ⚡</h2></summary>
+
+
 <h3>✳️규칙✳️</h3>
 1. commit 다같이 모였을 때 합니다! <br>
 2. 명령문으로 이해하기 쉽게 작성 합니다! <br>
@@ -21,4 +21,4 @@
 <li>[rename] : 파일 또는 폴더 명을 수정하거나 옮기는 작업만인 경우</li>
 <li>[remove] : 파일을 삭제하는 작업만 수행한 경우</li>
 </ul>
-</details>
+
