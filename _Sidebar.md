@@ -1,4 +1,4 @@
-<h1>✴️멋쟁이 10조✴️ </h1>
+<h1>✴️Twelive✴️ </h1>
 
 <h1><a href ="https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/%F0%9F%A6%BE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">🚗프로젝트 소개 🚗</a></h1>
 
@@ -12,10 +12,10 @@
 ## 주간 스프린트
 
 <details>
-<summary>1주차 주간 회고</summary>
+<summary>1단계 회고</summary>
 <div markdown="2">
 <ul>
-<li>123</li>
+<li>12312312313</li>
 <li>123</li>
 </ul>
 </div>
