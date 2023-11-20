@@ -1,7 +1,6 @@
 <h1>✴️Twelive✴️ </h1>
 
-<h1><a href ="https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/%F0%9F%A6%BE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C">🚗프로젝트 소개 🚗</a></h1>
-
+<h1>🚗프로젝트 소개 🚗</h1>
 
 <li><a href="https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/Commit-Convention-%E2%9A%A1">Commit Convention⚡</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL6/react-project-10/wiki/Coding-Convention-%E2%9A%A1">Coding Convention⚡</a></li>
